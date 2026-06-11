@@ -10,7 +10,7 @@
 	<!-- Title Tag  -->
     <title>GreenUp Hortifruti - Finalizar Pedido</title>
 	<!-- Favicon -->
-	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="icon" type="image/png" href="images/icon-greenup.png">
 	<!-- Web Font -->
 	<link href="https://fonts.googleapis.com/css?family=Poppins:200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" rel="stylesheet">
 	
@@ -56,6 +56,7 @@
 	<!--<link rel="stylesheet" href="css/color/color11.css">-->
 	<!--<link rel="stylesheet" href="css/color/color12.css">-->
 
+	<link rel="stylesheet" href="css/greenup-custom.css">
 	<link rel="stylesheet" href="#" id="colors">
 	
 </head>
@@ -174,7 +175,7 @@
 									<a href="#" class="single-icon"><i class="fa fa-user-circle-o" aria-hidden="true"></i></a>
 								</div>
 								<div class="sinlge-bar shopping">
-									<a href="#" class="single-icon"><i class="ti-bag"></i> <span class="total-count">2</span></a>
+									<a href="#" class="single-icon"><i class="ti-bag"></i> <span class="total-count">0</span></a>
 									<!-- Shopping Item -->
 									<div class="shopping-item">
 										<div class="dropdown-cart-header">
@@ -297,337 +298,88 @@
 				<div class="row"> 
 					<div class="col-lg-8 col-12">
 						<div class="checkout-form">
-							<h2>Make Your Checkout Here</h2>
-							<p>Please register in order to checkout more quickly</p>
+							<h2>Finalize seu Pedido</h2>
+							<p>Preencha seus dados para concluir a compra</p>
 							<!-- Form -->
 							<form class="form" method="post" action="#">
 								<div class="row">
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>First Name<span>*</span></label>
-											<input type="text" name="name" placeholder="" required="required">
+											<label id="lbl-nome">Nome<span>*</span></label>
+											<input type="text" id="co-nome" name="nome" placeholder="Seu nome" required>
+											<span class="field-err" id="err-nome"></span>
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>Last Name<span>*</span></label>
-											<input type="text" name="name" placeholder="" required="required">
+											<label id="lbl-sobrenome">Sobrenome<span>*</span></label>
+											<input type="text" id="co-sobrenome" name="sobrenome" placeholder="Seu sobrenome" required>
+											<span class="field-err" id="err-sobrenome"></span>
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>Email Address<span>*</span></label>
-											<input type="email" name="email" placeholder="" required="required">
+											<label id="lbl-email">E-mail<span>*</span></label>
+											<input type="email" id="co-email" name="email" placeholder="seu@email.com" required>
+											<span class="field-err" id="err-email"></span>
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>Phone Number<span>*</span></label>
-											<input type="number" name="number" placeholder="" required="required">
+											<label id="lbl-telefone">Telefone<span>*</span></label>
+											<input type="tel" id="co-telefone" name="telefone" placeholder="(00) 00000-0000" maxlength="15" required>
+											<span class="field-err" id="err-telefone"></span>
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>Country<span>*</span></label>
-											<select name="country_name" id="country">
-												<option value="AF">Afghanistan</option>
-												<option value="AX">Åland Islands</option>
-												<option value="AL">Albania</option>
-												<option value="DZ">Algeria</option>
-												<option value="AS">American Samoa</option>
-												<option value="AD">Andorra</option>
-												<option value="AO">Angola</option>
-												<option value="AI">Anguilla</option>
-												<option value="AQ">Antarctica</option>
-												<option value="AG">Antigua and Barbuda</option>
-												<option value="AR">Argentina</option>
-												<option value="AM">Armenia</option>
-												<option value="AW">Aruba</option>
-												<option value="AU">Australia</option>
-												<option value="AT">Austria</option>
-												<option value="AZ">Azerbaijan</option>
-												<option value="BS">Bahamas</option>
-												<option value="BH">Bahrain</option>
-												<option value="BD">Bangladesh</option>
-												<option value="BB">Barbados</option>
-												<option value="BY">Belarus</option>
-												<option value="BE">Belgium</option>
-												<option value="BZ">Belize</option>
-												<option value="BJ">Benin</option>
-												<option value="BM">Bermuda</option>
-												<option value="BT">Bhutan</option>
-												<option value="BO">Bolivia</option>
-												<option value="BA">Bosnia and Herzegovina</option>
-												<option value="BW">Botswana</option>
-												<option value="BV">Bouvet Island</option>
-												<option value="BR">Brazil</option>
-												<option value="IO">British Indian Ocean Territory</option>
-												<option value="VG">British Virgin Islands</option>
-												<option value="BN">Brunei</option>
-												<option value="BG">Bulgaria</option>
-												<option value="BF">Burkina Faso</option>
-												<option value="BI">Burundi</option>
-												<option value="KH">Cambodia</option>
-												<option value="CM">Cameroon</option>
-												<option value="CA">Canada</option>
-												<option value="CV">Cape Verde</option>
-												<option value="KY">Cayman Islands</option>
-												<option value="CF">Central African Republic</option>
-												<option value="TD">Chad</option>
-												<option value="CL">Chile</option>
-												<option value="CN">China</option>
-												<option value="CX">Christmas Island</option>
-												<option value="CC">Cocos [Keeling] Islands</option>
-												<option value="CO">Colombia</option>
-												<option value="KM">Comoros</option>
-												<option value="CG">Congo - Brazzaville</option>
-												<option value="CD">Congo - Kinshasa</option>
-												<option value="CK">Cook Islands</option>
-												<option value="CR">Costa Rica</option>
-												<option value="CI">Côte d’Ivoire</option>
-												<option value="HR">Croatia</option>
-												<option value="CU">Cuba</option>
-												<option value="CY">Cyprus</option>
-												<option value="CZ">Czech Republic</option>
-												<option value="DK">Denmark</option>
-												<option value="DJ">Djibouti</option>
-												<option value="DM">Dominica</option>
-												<option value="DO">Dominican Republic</option>
-												<option value="EC">Ecuador</option>
-												<option value="EG">Egypt</option>
-												<option value="SV">El Salvador</option>
-												<option value="GQ">Equatorial Guinea</option>
-												<option value="ER">Eritrea</option>
-												<option value="EE">Estonia</option>
-												<option value="ET">Ethiopia</option>
-												<option value="FK">Falkland Islands</option>
-												<option value="FO">Faroe Islands</option>
-												<option value="FJ">Fiji</option>
-												<option value="FI">Finland</option>
-												<option value="FR">France</option>
-												<option value="GF">French Guiana</option>
-												<option value="PF">French Polynesia</option>
-												<option value="TF">French Southern Territories</option>
-												<option value="GA">Gabon</option>
-												<option value="GM">Gambia</option>
-												<option value="GE">Georgia</option>
-												<option value="DE">Germany</option>
-												<option value="GH">Ghana</option>
-												<option value="GI">Gibraltar</option>
-												<option value="GR">Greece</option>
-												<option value="GL">Greenland</option>
-												<option value="GD">Grenada</option>
-												<option value="GP">Guadeloupe</option>
-												<option value="GU">Guam</option>
-												<option value="GT">Guatemala</option>
-												<option value="GG">Guernsey</option>
-												<option value="GN">Guinea</option>
-												<option value="GW">Guinea-Bissau</option>
-												<option value="GY">Guyana</option>
-												<option value="HT">Haiti</option>
-												<option value="HM">Heard Island and McDonald Islands</option>
-												<option value="HN">Honduras</option>
-												<option value="HK">Hong Kong SAR China</option>
-												<option value="HU">Hungary</option>
-												<option value="IS">Iceland</option>
-												<option value="IN">India</option>
-												<option value="ID">Indonesia</option>
-												<option value="IR">Iran</option>
-												<option value="IQ">Iraq</option>
-												<option value="IE">Ireland</option>
-												<option value="IM">Isle of Man</option>
-												<option value="IL">Israel</option>
-												<option value="IT">Italy</option>
-												<option value="JM">Jamaica</option>
-												<option value="JP">Japan</option>
-												<option value="JE">Jersey</option>
-												<option value="JO">Jordan</option>
-												<option value="KZ">Kazakhstan</option>
-												<option value="KE">Kenya</option>
-												<option value="KI">Kiribati</option>
-												<option value="KW">Kuwait</option>
-												<option value="KG">Kyrgyzstan</option>
-												<option value="LA">Laos</option>
-												<option value="LV">Latvia</option>
-												<option value="LB">Lebanon</option>
-												<option value="LS">Lesotho</option>
-												<option value="LR">Liberia</option>
-												<option value="LY">Libya</option>
-												<option value="LI">Liechtenstein</option>
-												<option value="LT">Lithuania</option>
-												<option value="LU">Luxembourg</option>
-												<option value="MO">Macau SAR China</option>
-												<option value="MK">Macedonia</option>
-												<option value="MG">Madagascar</option>
-												<option value="MW">Malawi</option>
-												<option value="MY">Malaysia</option>
-												<option value="MV">Maldives</option>
-												<option value="ML">Mali</option>
-												<option value="MT">Malta</option>
-												<option value="MH">Marshall Islands</option>
-												<option value="MQ">Martinique</option>
-												<option value="MR">Mauritania</option>
-												<option value="MU">Mauritius</option>
-												<option value="YT">Mayotte</option>
-												<option value="MX">Mexico</option>
-												<option value="FM">Micronesia</option>
-												<option value="MD">Moldova</option>
-												<option value="MC">Monaco</option>
-												<option value="MN">Mongolia</option>
-												<option value="ME">Montenegro</option>
-												<option value="MS">Montserrat</option>
-												<option value="MA">Morocco</option>
-												<option value="MZ">Mozambique</option>
-												<option value="MM">Myanmar [Burma]</option>
-												<option value="NA">Namibia</option>
-												<option value="NR">Nauru</option>
-												<option value="NP">Nepal</option>
-												<option value="NL">Netherlands</option>
-												<option value="AN">Netherlands Antilles</option>
-												<option value="NC">New Caledonia</option>
-												<option value="NZ">New Zealand</option>
-												<option value="NI">Nicaragua</option>
-												<option value="NE">Niger</option>
-												<option value="NG">Nigeria</option>
-												<option value="NU">Niue</option>
-												<option value="NF">Norfolk Island</option>
-												<option value="MP">Northern Mariana Islands</option>
-												<option value="KP">North Korea</option>
-												<option value="NO">Norway</option>
-												<option value="OM">Oman</option>
-												<option value="PK">Pakistan</option>
-												<option value="PW">Palau</option>
-												<option value="PS">Palestinian Territories</option>
-												<option value="PA">Panama</option>
-												<option value="PG">Papua New Guinea</option>
-												<option value="PY">Paraguay</option>
-												<option value="PE">Peru</option>
-												<option value="PH">Philippines</option>
-												<option value="PN">Pitcairn Islands</option>
-												<option value="PL">Poland</option>
-												<option value="PT">Portugal</option>
-												<option value="PR">Puerto Rico</option>
-												<option value="QA">Qatar</option>
-												<option value="RE">Réunion</option>
-												<option value="RO">Romania</option>
-												<option value="RU">Russia</option>
-												<option value="RW">Rwanda</option>
-												<option value="BL">Saint Barthélemy</option>
-												<option value="SH">Saint Helena</option>
-												<option value="KN">Saint Kitts and Nevis</option>
-												<option value="LC">Saint Lucia</option>
-												<option value="MF">Saint Martin</option>
-												<option value="PM">Saint Pierre and Miquelon</option>
-												<option value="VC">Saint Vincent and the Grenadines</option>
-												<option value="WS">Samoa</option>
-												<option value="SM">San Marino</option>
-												<option value="ST">São Tomé and Príncipe</option>
-												<option value="SA">Saudi Arabia</option>
-												<option value="SN">Senegal</option>
-												<option value="RS">Serbia</option>
-												<option value="SC">Seychelles</option>
-												<option value="SL">Sierra Leone</option>
-												<option value="SG">Singapore</option>
-												<option value="SK">Slovakia</option>
-												<option value="SI">Slovenia</option>
-												<option value="SB">Solomon Islands</option>
-												<option value="SO">Somalia</option>
-												<option value="ZA">South Africa</option>
-												<option value="GS">South Georgia</option>
-												<option value="KR">South Korea</option>
-												<option value="ES">Spain</option>
-												<option value="LK">Sri Lanka</option>
-												<option value="SD">Sudan</option>
-												<option value="SR">Suriname</option>
-												<option value="SJ">Svalbard and Jan Mayen</option>
-												<option value="SZ">Swaziland</option>
-												<option value="SE">Sweden</option>
-												<option value="CH">Switzerland</option>
-												<option value="SY">Syria</option>
-												<option value="TW">Taiwan</option>
-												<option value="TJ">Tajikistan</option>
-												<option value="TZ">Tanzania</option>
-												<option value="TH">Thailand</option>
-												<option value="TL">Timor-Leste</option>
-												<option value="TG">Togo</option>
-												<option value="TK">Tokelau</option>
-												<option value="TO">Tonga</option>
-												<option value="TT">Trinidad and Tobago</option>
-												<option value="TN">Tunisia</option>
-												<option value="TR">Turkey</option>
-												<option value="TM">Turkmenistan</option>
-												<option value="TC">Turks and Caicos Islands</option>
-												<option value="TV">Tuvalu</option>
-												<option value="UG">Uganda</option>
-												<option value="UA">Ukraine</option>
-												<option value="AE">United Arab Emirates</option>
-												<option value="US" selected="selected">United Kingdom</option>
-												<option value="UY">Uruguay</option>
-												<option value="UM">U.S. Minor Outlying Islands</option>
-												<option value="VI">U.S. Virgin Islands</option>
-												<option value="UZ">Uzbekistan</option>
-												<option value="VU">Vanuatu</option>
-												<option value="VA">Vatican City</option>
-												<option value="VE">Venezuela</option>
-												<option value="VN">Vietnam</option>
-												<option value="WF">Wallis and Futuna</option>
-												<option value="EH">Western Sahara</option>
-												<option value="YE">Yemen</option>
-												<option value="ZM">Zambia</option>
-												<option value="ZW">Zimbabwe</option>
-											</select>
+											<label id="lbl-cep">CEP<span>*</span></label>
+											<div style="position:relative;">
+												<input type="text" id="co-cep" name="cep" placeholder="00000-000" maxlength="9" required>
+												<span id="cep-loading" style="display:none;position:absolute;right:10px;top:50%;transform:translateY(-50%);color:#888;font-size:12px;">Buscando...</span>
+											</div>
+											<span class="field-err" id="err-cep"></span>
+										</div>
+									</div>
+									
+									<div class="col-lg-6 col-md-6 col-12">
+										<div class="form-group">
+											<label id="lbl-bairro">Bairro<span>*</span></label>
+											<input type="text" id="co-bairro" name="bairro" placeholder="Bairro" required>
+											<span class="field-err" id="err-bairro"></span>
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>State / Divition<span>*</span></label>
-											<select name="state-province" id="state-province">
-												<option value="divition" selected="selected">New Yourk</option>
-												<option>Los Angeles</option>
-												<option>Chicago</option>
-												<option>Houston</option>
-												<option>San Diego</option>
-												<option>Dallas</option>
-												<option>Charlotte</option>
-											</select>
+											<label id="lbl-endereco">Endereço<span>*</span></label>
+											<input type="text" id="co-endereco" name="endereco" placeholder="Rua, número" required>
+											<span class="field-err" id="err-endereco"></span>
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>Address Line 1<span>*</span></label>
-											<input type="text" name="address" placeholder="" required="required">
+											<label id="lbl-complemento">Complemento</label>
+											<input type="text" id="co-complemento" name="complemento" placeholder="Apto, bloco, etc.">
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>Address Line 2<span>*</span></label>
-											<input type="text" name="address" placeholder="" required="required">
+											<label id="lbl-cidade">Cidade<span>*</span></label>
+											<input type="text" id="co-cidade" name="cidade" placeholder="Cidade" required>
+											<span class="field-err" id="err-cidade"></span>
 										</div>
 									</div>
 									<div class="col-lg-6 col-md-6 col-12">
 										<div class="form-group">
-											<label>Postal Code<span>*</span></label>
-											<input type="text" name="post" placeholder="" required="required">
-										</div>
-									</div>
-									<div class="col-lg-6 col-md-6 col-12">
-										<div class="form-group">
-											<label>Company<span>*</span></label>
-											<select name="company_name" id="company">
-												<option value="company" selected="selected">Microsoft</option>
-												<option>Apple</option>
-												<option>Xaiomi</option>
-												<option>Huawer</option>
-												<option>GreenUp Hortifruti</option>
-												<option>Samsung</option>
-												<option>Motorola</option>
-											</select>
+											<label id="lbl-estado">Estado<span>*</span></label>
+											<input type="text" id="co-estado" name="estado" placeholder="Estado" maxlength="2" required>
+											<span class="field-err" id="err-estado"></span>
 										</div>
 									</div>
 									<div class="col-12">
 										<div class="form-group create-account">
 											<input id="cbox" type="checkbox">
-											<label>Create an account?</label>
+											<label for="cbox">Criar uma conta?</label>
 										</div>
 									</div>
 								</div>
@@ -639,24 +391,24 @@
 						<div class="order-details">
 							<!-- Order Widget -->
 							<div class="single-widget">
-								<h2>CART  TOTALS</h2>
+								<h2>Resumo do Pedido</h2>
 								<div class="content">
 									<ul>
-										<li>Sub Total<span>$330.00</span></li>
-										<li>(+) Shipping<span>$10.00</span></li>
-										<li class="last">Total<span>$340.00</span></li>
+										<li>Subtotal<span id="co-subtotal">R$ 0,00</span></li>
+										<li>Frete<span>Grátis</span></li>
+										<li class="last">Total<span id="co-total">R$ 0,00</span></li>
 									</ul>
 								</div>
 							</div>
 							<!--/ End Order Widget -->
 							<!-- Order Widget -->
 							<div class="single-widget">
-								<h2>Payments</h2>
+								<h2>Pagamento</h2>
 								<div class="content">
 									<div class="checkbox">
-										<label class="checkbox-inline" for="1"><input name="updates" id="1" type="checkbox"> Check Payments</label>
-										<label class="checkbox-inline" for="2"><input name="news" id="2" type="checkbox"> Cash On Delivery</label>
-										<label class="checkbox-inline" for="3"><input name="news" id="3" type="checkbox"> PayPal</label>
+										<label class="checkbox-inline" for="p1"><input name="pagamento" id="p1" type="radio" value="boleto"> Boleto Bancário</label>
+										<label class="checkbox-inline" for="p2"><input name="pagamento" id="p2" type="radio" value="pix"> PIX</label>
+										<label class="checkbox-inline" for="p3"><input name="pagamento" id="p3" type="radio" value="cartao"> Cartão de Crédito</label>
 									</div>
 								</div>
 							</div>
@@ -672,7 +424,7 @@
 							<div class="single-widget get-button">
 								<div class="content">
 									<div class="button">
-										<a href="#" class="btn">proceed to checkout</a>
+										<a href="#" class="btn" id="btn-finalizar">Finalizar Pedido</a>
 									</div>
 								</div>
 							</div>
@@ -737,11 +489,11 @@
 						<div class="col-lg-8 offset-lg-2 col-12">
 							<!-- Start Newsletter Inner -->
 							<div class="inner">
-								<h4>Newsletter</h4>
+								<h4>📬 Newsletter GreenUp</h4>
 								<p> Assine nossa newsletter e ganhe <span>10%</span> de desconto na primeira compra</p>
 								<form action="mail/mail.php" method="get" target="_blank" class="newsletter-inner">
-									<input name="EMAIL" placeholder="Your email address" required="" type="email">
-									<button class="btn">Subscribe</button>
+									<input name="EMAIL" placeholder="Seu endereço de e-mail" required="" type="email">
+									<button class="btn">Assinar</button>
 								</form>
 							</div>
 							<!-- End Newsletter Inner -->
@@ -762,23 +514,23 @@
 							<!-- Single Widget -->
 							<div class="single-footer about">
 								<div class="logo">
-									<a href="greenup.html"><img src="images/logo2.png" alt="#"></a>
+									<a href="greenup.html"><img src="images/green_up-removebg-preview (2).png" alt="GreenUp" style="width:200px;"></a>
 								</div>
-								<p class="text">Praesent dapibus, neque id cursus ucibus, tortor neque egestas augue,  magna eros eu erat. Aliquam erat volutpat. Nam dui mi, tincidunt quis, accumsan porttitor, facilisis luctus, metus.</p>
-								<p class="call">Got Question? Call us 24/7<span><a href="tel:123456789">+0123 456 789</a></span></p>
+								<p class="text">Mais do que um hortifruti, buscamos ser referência em qualidade, confiança e bom atendimento.</p>
+								<p class="call">Tem dúvidas? Ligue 24h<span><a href="tel:123456789">+0123 456 789</a></span></p>
 							</div>
 							<!-- End Single Widget -->
 						</div>
 						<div class="col-lg-2 col-md-6 col-12">
 							<!-- Single Widget -->
 							<div class="single-footer links">
-								<h4>Information</h4>
+								<h4>Informações</h4>
 								<ul>
-									<li><a href="#">About Us</a></li>
-									<li><a href="#">Faq</a></li>
-									<li><a href="#">Terms & Conditions</a></li>
-									<li><a href="#">Contact Us</a></li>
-									<li><a href="#">Help</a></li>
+									<li><a href="about-us.html">Sobre Nós</a></li>
+									<li><a href="#">Perguntas Frequentes</a></li>
+									<li><a href="#">Termos e Condições</a></li>
+									<li><a href="contact.html">Fale Conosco</a></li>
+									<li><a href="#">Ajuda</a></li>
 								</ul>
 							</div>
 							<!-- End Single Widget -->
@@ -786,13 +538,13 @@
 						<div class="col-lg-2 col-md-6 col-12">
 							<!-- Single Widget -->
 							<div class="single-footer links">
-								<h4>Customer Service</h4>
+								<h4>Atendimento</h4>
 								<ul>
-									<li><a href="#">Payment Methods</a></li>
-									<li><a href="#">Money-back</a></li>
-									<li><a href="#">Returns</a></li>
-									<li><a href="#">Shipping</a></li>
-									<li><a href="#">Privacy Policy</a></li>
+									<li><a href="#">Formas de Pagamento</a></li>
+									<li><a href="#">Reembolso</a></li>
+									<li><a href="#">Devoluções</a></li>
+									<li><a href="#">Entrega</a></li>
+									<li><a href="#">Política de Privacidade</a></li>
 								</ul>
 							</div>
 							<!-- End Single Widget -->
@@ -800,14 +552,14 @@
 						<div class="col-lg-3 col-md-6 col-12">
 							<!-- Single Widget -->
 							<div class="single-footer social">
-								<h4>Get In Tuch</h4>
+								<h4>Contato</h4>
 								<!-- Single Widget -->
 								<div class="contact">
 									<ul>
-										<li>NO. 342 - London Oxford Street.</li>
-										<li>012 United Kingdom.</li>
-										<li>info@eshop.com</li>
-										<li>+032 3456 7890</li>
+										<li>Rua das Hortências, 342</li>
+										<li>São Paulo - SP, 01234-567</li>
+										<li>contato@greenup.com</li>
+										<li>+11 9 9999-8888</li>
 									</ul>
 								</div>
 								<!-- End Single Widget -->
@@ -881,5 +633,165 @@
 	<script src="js/easing.js"></script>
 	<!-- Active JS -->
 	<script src="js/active.js"></script>
+	<!-- Cart + Validação Checkout -->
+	<script src="js/cart.js"></script>
+	<script>
+	(function(){
+		/* ── Totais do carrinho ───────────────────────────── */
+		function fmt(n){ return 'R$ '+n.toFixed(2).replace('.',','); }
+		function updateTotals(){
+			var items = typeof GreenUpCart !== 'undefined' ? GreenUpCart.getItems() : [];
+			var sub = items.reduce(function(s,i){return s+i.price*i.qty;},0);
+			var el1 = document.getElementById('co-subtotal');
+			var el2 = document.getElementById('co-total');
+			if(el1) el1.textContent = fmt(sub);
+			if(el2) el2.textContent = fmt(sub);
+		}
+
+		/* ── Máscara telefone ─────────────────────────────── */
+		var telEl = document.getElementById('co-telefone');
+		if(telEl){
+			telEl.addEventListener('input', function(){
+				var v = this.value.replace(/\D/g,'');
+				if(v.length <= 10)
+					v = v.replace(/(\d{2})(\d{4})(\d{0,4})/,'($1) $2-$3');
+				else
+					v = v.replace(/(\d{2})(\d{5})(\d{0,4})/,'($1) $2-$3');
+				this.value = v.replace(/-$/,'');
+			});
+		}
+
+		/* ── Máscara CEP + ViaCEP ─────────────────────────── */
+		var cepEl   = document.getElementById('co-cep');
+		var loadEl  = document.getElementById('cep-loading');
+		var errCep  = document.getElementById('err-cep');
+		var endEl   = document.getElementById('co-endereco');
+		var bairroEl= document.getElementById('co-bairro');
+		var cidadeEl= document.getElementById('co-cidade');
+		var estadoEl= document.getElementById('co-estado');
+
+		if(cepEl){
+			cepEl.addEventListener('input', function(){
+				var v = this.value.replace(/\D/g,'');
+				if(v.length > 5) v = v.slice(0,5)+'-'+v.slice(5,8);
+				this.value = v;
+				if(errCep) errCep.textContent = '';
+				cepEl.classList.remove('input-error','input-ok');
+			});
+			cepEl.addEventListener('blur', function(){
+				var raw = this.value.replace(/\D/g,'');
+				if(raw.length !== 8) return;
+				if(loadEl) loadEl.style.display='inline';
+				fetch('https://viacep.com.br/ws/'+raw+'/json/')
+					.then(function(r){return r.json();})
+					.then(function(d){
+						if(loadEl) loadEl.style.display='none';
+						if(d.erro){
+							if(errCep){ errCep.textContent='CEP inválido ou não encontrado.'; errCep.style.color='#c62828'; }
+							cepEl.classList.add('input-error');
+							return;
+						}
+						cepEl.classList.add('input-ok');
+						if(endEl   && d.logradouro) endEl.value   = d.logradouro;
+						if(bairroEl&& d.bairro    ) bairroEl.value = d.bairro;
+						if(cidadeEl&& d.localidade) cidadeEl.value = d.localidade;
+						if(estadoEl&& d.uf        ) estadoEl.value = d.uf;
+						if(errCep) errCep.textContent='';
+					})
+					.catch(function(){
+						if(loadEl) loadEl.style.display='none';
+						if(errCep) errCep.textContent='Erro ao buscar CEP. Verifique sua conexão.';
+					});
+			});
+		}
+
+		/* ── Validação do formulário ──────────────────────── */
+		var fields = {
+			nome:      { id:'co-nome',       lbl:'lbl-nome',      err:'err-nome'      },
+			sobrenome: { id:'co-sobrenome',  lbl:'lbl-sobrenome', err:'err-sobrenome' },
+			email:     { id:'co-email',      lbl:'lbl-email',     err:'err-email'     },
+			telefone:  { id:'co-telefone',   lbl:'lbl-telefone',  err:'err-telefone'  },
+			cep:       { id:'co-cep',        lbl:'lbl-cep',       err:'err-cep'       },
+			bairro:    { id:'co-bairro',     lbl:'lbl-bairro',    err:'err-bairro'    },
+			endereco:  { id:'co-endereco',   lbl:'lbl-endereco',  err:'err-endereco'  },
+			cidade:    { id:'co-cidade',     lbl:'lbl-cidade',    err:'err-cidade'    },
+			estado:    { id:'co-estado',     lbl:'lbl-estado',    err:'err-estado'    }
+		};
+
+		Object.keys(fields).forEach(function(k){
+			var f = fields[k];
+			f.el  = document.getElementById(f.id);
+			f.lbl = document.getElementById(f.lbl);
+			f.errEl = document.getElementById(f.err);
+			if(f.el){
+				f.el.addEventListener('input', function(){ validateField(k); });
+				f.el.addEventListener('blur',  function(){ validateField(k); });
+			}
+		});
+
+		function setError(k, msg){
+			var f = fields[k];
+			if(f.el)    f.el.classList.add('input-error'); f.el && f.el.classList.remove('input-ok');
+			if(f.lbl)   f.lbl.classList.add('label-error');
+			if(f.errEl){ f.errEl.textContent=msg; f.errEl.style.display='block'; f.errEl.style.color='#c62828'; }
+		}
+		function clearErr(k){
+			var f = fields[k];
+			if(f.el)    { f.el.classList.remove('input-error'); f.el.classList.add('input-ok'); }
+			if(f.lbl)   f.lbl.classList.remove('label-error');
+			if(f.errEl) { f.errEl.textContent=''; f.errEl.style.display='none'; }
+		}
+
+		function validateField(k){
+			var f = fields[k];
+			if(!f.el) return true;
+			var val = f.el.value.trim();
+			if(k==='email'){
+				var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+				if(!val){ setError(k,'E-mail obrigatório.'); return false; }
+				if(!re.test(val)){ setError(k,'E-mail inválido.'); return false; }
+			} else if(k==='telefone'){
+				var digits=val.replace(/\D/g,'');
+				if(digits.length<10){ setError(k,'Telefone inválido.'); return false; }
+			} else if(k==='cep'){
+				var raw=val.replace(/\D/g,'');
+				if(raw.length!==8){ setError(k,'CEP deve ter 8 dígitos.'); return false; }
+			} else {
+				if(!val){ setError(k,'Campo obrigatório.'); return false; }
+			}
+			clearErr(k); return true;
+		}
+
+		var btnFinalizar = document.getElementById('btn-finalizar');
+		if(btnFinalizar){
+			btnFinalizar.addEventListener('click', function(e){
+				e.preventDefault();
+				var ok = Object.keys(fields).map(validateField).every(Boolean);
+				var alertEl = document.getElementById('alert-checkout');
+				if(!ok){
+					if(alertEl){ alertEl.textContent='⚠️ Preencha todos os campos obrigatórios corretamente.'; alertEl.style.display='block'; }
+					var firstErr = document.querySelector('#form-checkout .input-error');
+					if(firstErr) firstErr.scrollIntoView({behavior:'smooth',block:'center'});
+				} else {
+					if(alertEl) alertEl.style.display='none';
+					alert('✅ Pedido finalizado com sucesso! Obrigado pela sua compra na GreenUp!');
+				}
+			});
+		}
+
+		document.addEventListener('DOMContentLoaded', function(){
+			updateTotals();
+			/* inline style for field-err */
+			var style = document.createElement('style');
+			style.textContent = [
+				'.field-err{display:none;font-size:12px;color:#c62828;margin-top:4px;}',
+				'.form-group input.input-error{border-color:#e53935!important;background:#fff8f8;}',
+				'.form-group input.input-ok{border-color:#43a047!important;}',
+				'.form-group label.label-error{color:#c62828!important;}'
+			].join('');
+			document.head.appendChild(style);
+		});
+	})();
+	</script>
 </body>
 </html>

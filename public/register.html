@@ -57,6 +57,19 @@
 		}
 		.alert-server-error.visible { display: block; }
 	</style>
+	<script>
+	function mascara(m, t) {
+		var digits = t.value.replace(/\D/g, '');
+		var out = '';
+		var d = 0;
+		for (var i = 0; i < m.length; i++) {
+			if (d >= digits.length) break;
+			if (m[i] === '#') { out += digits[d++]; }
+			else               { out += m[i]; }
+		}
+		if (t.value !== out) t.value = out;
+	}
+	</script>
 </head>
 <body class="js">
 
@@ -222,6 +235,7 @@
 
 						<!-- name="nome" e name="senha" coincidem com o backend Express -->
 						<form class="form" id="form-register" method="post" action="/cadastro" novalidate>
+							<input type="hidden" name="origem" value="site">
 							<div class="row">
 								<div class="col-12">
 									<div class="form-group">
@@ -232,9 +246,23 @@
 								</div>
 								<div class="col-12">
 									<div class="form-group">
+										<label id="lbl-cpf">Seu CPF<span>*</span></label>
+										<input type="text" id="reg-cpf" name="cpf" placeholder="000.000.000-00" maxlength="14" oninput="mascara('###.###.###-##', this)" required="required">
+										<span class="field-error-msg" id="err-cpf"></span>
+									</div>
+								</div>
+								<div class="col-12">
+									<div class="form-group">
 										<label id="lbl-email">Seu E-mail<span>*</span></label>
 										<input type="email" id="reg-email" name="email" placeholder="seu@email.com" required="required">
 										<span class="field-error-msg" id="err-email"></span>
+									</div>
+								</div>
+								<div class="col-12">
+									<div class="form-group">
+										<label id="lbl-telefone">Seu Telefone<span>*</span></label>
+										<input type="text" id="reg-telefone" name="telefone" placeholder="(00) 00000-0000" maxlength="15" oninput="mascara('(##)#####-####', this)" required="required">
+										<span class="field-error-msg" id="err-telefone"></span>
 									</div>
 								</div>
 								<div class="col-12">
@@ -259,95 +287,180 @@
 								</div>
 							</div>
 						</form>
+						<!-- Sucesso -->
+						<div id="reg-success" style="display:none;background:#e8f5e9;color:#1b5e20;border:1px solid #a5d6a7;border-radius:10px;padding:28px 24px;margin-top:20px;text-align:center;font-size:1rem;line-height:1.8;">
+						</div>
 
 						<script>
-						(function() {
-							var form = document.getElementById('form-register');
-							var fields = {
-								nome:    { el: null, lbl: null, err: null },
-								email:   { el: null, lbl: null, err: null },
-								senha:   { el: null, lbl: null, err: null },
-								confirma:{ el: null, lbl: null, err: null }
-							};
+				(function () {
+					var form     = document.getElementById('form-register');
+					var alertSrv = document.getElementById('alert-server');
+					var successEl= document.getElementById('reg-success');
 
-							function init() {
-								Object.keys(fields).forEach(function(k) {
-									fields[k].el  = document.getElementById('reg-' + k);
-									fields[k].lbl = document.getElementById('lbl-' + k);
-									fields[k].err = document.getElementById('err-' + k);
-								});
-								Object.keys(fields).forEach(function(k) {
-									fields[k].el.addEventListener('input', function() { validateField(k); });
-									fields[k].el.addEventListener('blur',  function() { validateField(k); });
-								});
+					var fields = {
+						nome:     { el: null, lbl: null, err: null },
+						cpf:      { el: null, lbl: null, err: null },
+						email:    { el: null, lbl: null, err: null },
+						telefone: { el: null, lbl: null, err: null },
+						senha:    { el: null, lbl: null, err: null },
+						confirma: { el: null, lbl: null, err: null }
+					};
 
-								// Erros do servidor via URL
-								var params = new URLSearchParams(window.location.search);
-								var erro = params.get('erro');
-								var alertEl = document.getElementById('alert-server');
-								if (erro === 'email_duplicado') {
-									alertEl.textContent = '⚠️ Este e-mail já está cadastrado. Tente fazer login.';
-									alertEl.classList.add('visible');
-									fields.email.el.classList.add('input-error');
-									fields.email.lbl.classList.add('label-error');
-								} else if (erro === 'campos') {
-									alertEl.textContent = '⚠️ Preencha todos os campos obrigatórios corretamente.';
-									alertEl.classList.add('visible');
-								}
+					/* ── Validação de CPF (algoritmo oficial) ─────────── */
+					function validarCPF(cpf) {
+						var nums = cpf.replace(/\D/g, '');
+						if (nums.length !== 11) return false;
+						// Rejeita sequências iguais: 000...111...999...
+						if (/^(\d)\1{10}$/.test(nums)) return false;
+						var soma, resto, i;
+						// 1º dígito verificador
+						soma = 0;
+						for (i = 1; i <= 9; i++) soma += parseInt(nums[i - 1]) * (11 - i);
+						resto = (soma * 10) % 11;
+						if (resto === 10 || resto === 11) resto = 0;
+						if (resto !== parseInt(nums[9])) return false;
+						// 2º dígito verificador
+						soma = 0;
+						for (i = 1; i <= 10; i++) soma += parseInt(nums[i - 1]) * (12 - i);
+						resto = (soma * 10) % 11;
+						if (resto === 10 || resto === 11) resto = 0;
+						if (resto !== parseInt(nums[10])) return false;
+						return true;
+					}
+
+					function setError(k, msg) {
+						fields[k].el.classList.add('input-error');
+						fields[k].el.classList.remove('input-ok');
+						if (fields[k].lbl) fields[k].lbl.classList.add('label-error');
+						fields[k].err.textContent = msg;
+						fields[k].err.classList.add('visible');
+					}
+
+					function clearError(k) {
+						fields[k].el.classList.remove('input-error');
+						fields[k].el.classList.add('input-ok');
+						if (fields[k].lbl) fields[k].lbl.classList.remove('label-error');
+						fields[k].err.textContent = '';
+						fields[k].err.classList.remove('visible');
+					}
+
+					function validateField(k) {
+						var val = fields[k].el.value;
+						if (k === 'nome') {
+							if (!val.trim())           { setError(k, 'O nome é obrigatório.'); return false; }
+							if (val.trim().length < 3) { setError(k, 'Nome deve ter pelo menos 3 caracteres.'); return false; }
+						} else if (k === 'cpf') {
+							var digits = val.replace(/\D/g, '');
+							if (!digits)               { setError(k, 'O CPF é obrigatório.'); return false; }
+							if (digits.length < 11)    { setError(k, 'CPF incompleto. Informe os 11 dígitos.'); return false; }
+							if (!validarCPF(val))      { setError(k, 'CPF inválido. Verifique os dígitos informados.'); return false; }
+						} else if (k === 'email') {
+							var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+							if (!val.trim())           { setError(k, 'O e-mail é obrigatório.'); return false; }
+							if (!re.test(val.trim()))  { setError(k, 'Insira um e-mail válido.'); return false; }
+						} else if (k === 'telefone') {
+							if (!val.trim())                        { setError(k, 'O telefone é obrigatório.'); return false; }
+							if (val.replace(/\D/g,'').length < 10) { setError(k, 'Telefone deve ter ao menos 10 dígitos.'); return false; }
+						} else if (k === 'senha') {
+							if (!val)           { setError(k, 'A senha é obrigatória.'); return false; }
+							if (val.length < 6) { setError(k, 'A senha deve ter pelo menos 6 caracteres.'); return false; }
+							if (fields.confirma.el.value) validateField('confirma');
+						} else if (k === 'confirma') {
+							if (!val)                             { setError(k, 'Por favor, confirme sua senha.'); return false; }
+							if (val !== fields.senha.el.value)    { setError(k, 'As senhas não coincidem.'); return false; }
+						}
+						clearError(k); return true;
+					}
+
+					function validateAll() {
+						var results = ['nome','cpf','email','telefone','senha','confirma'].map(function(k){ return validateField(k); });
+						return results.every(Boolean);
+					}
+
+					function init() {
+						Object.keys(fields).forEach(function (k) {
+							fields[k].el  = document.getElementById('reg-' + k);
+							fields[k].lbl = document.getElementById('lbl-' + k);
+							fields[k].err = document.getElementById('err-' + k);
+						});
+
+						Object.keys(fields).forEach(function (k) {
+							fields[k].el.addEventListener('input', function () { validateField(k); });
+							fields[k].el.addEventListener('blur',  function () { validateField(k); });
+						});
+
+						// Bloqueia espaço no e-mail
+						fields.email.el.addEventListener('keypress', function (e) {
+							if (e.key === ' ') e.preventDefault();
+						});
+						fields.email.el.addEventListener('paste', function (e) {
+							var pasted = (e.clipboardData || window.clipboardData).getData('text');
+							if (pasted && pasted.indexOf(' ') !== -1) {
+								e.preventDefault();
+								this.value = pasted.replace(/\s/g, '');
+								validateField('email');
+							}
+						});
+
+						// Erros vindos do servidor via URL
+						var params   = new URLSearchParams(window.location.search);
+						var erro     = params.get('erro');
+						if (erro === 'email_duplicado') {
+							alertSrv.textContent = ' Este e-mail já está cadastrado. Tente fazer login.';
+							alertSrv.classList.add('visible');
+							fields.email.el.classList.add('input-error');
+							if (fields.email.lbl) fields.email.lbl.classList.add('label-error');
+						} else if (erro === 'campos') {
+							alertSrv.textContent = ' Preencha todos os campos obrigatórios corretamente.';
+							alertSrv.classList.add('visible');
+						}
+						// Sucesso vindo do servidor
+						if (params.get('sucesso') === '1') {
+							form.style.display = 'none';
+							if (successEl) { successEl.style.display = 'block'; }
+							setTimeout(function () { window.location.href = 'login.html'; }, 3000);
+						}
+
+						// Submit – validação client-side
+						form.addEventListener('submit', function (e) {
+							e.preventDefault();
+							if (!validateAll()) {
+								alertSrv.textContent = ' Corrija os campos em vermelho antes de continuar.';
+								alertSrv.classList.add('visible');
+								var firstErr = form.querySelector('.input-error');
+								if (firstErr) firstErr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+								return;
+							}
+							alertSrv.classList.remove('visible');
+
+							// ── Sucesso ──────────────────────────────────────
+							var primeiroNome = fields.nome.el.value.trim().split(' ')[0];
+							if (successEl) {
+								successEl.innerHTML =
+									'<span style="font-size:1.5rem;"></span><br>' +
+									'<strong>' + primeiroNome + '</strong>, cadastro realizado com sucesso!<br>' +
+									'<small style="font-weight:400;">Redirecionando para o login em instantes...</small>';
+								successEl.style.display = 'block';
 							}
 
-							function setError(k, msg) {
-								fields[k].el.classList.add('input-error');
-								fields[k].el.classList.remove('input-ok');
-								fields[k].lbl.classList.add('label-error');
-								fields[k].err.textContent = msg;
-								fields[k].err.classList.add('visible');
-							}
-
-							function clearError(k) {
-								fields[k].el.classList.remove('input-error');
-								fields[k].el.classList.add('input-ok');
-								fields[k].lbl.classList.remove('label-error');
-								fields[k].err.textContent = '';
+							// Limpa todos os campos
+							form.reset();
+							Object.keys(fields).forEach(function (k) {
+								fields[k].el.classList.remove('input-ok', 'input-error');
+								if (fields[k].lbl) fields[k].lbl.classList.remove('label-error');
 								fields[k].err.classList.remove('visible');
-							}
+								fields[k].err.textContent = '';
+							});
+							form.style.display = 'none';
 
-							function validateField(k) {
-								var val = fields[k].el.value;
-								if (k === 'nome') {
-									if (!val.trim()) setError(k, 'O nome é obrigatório.');
-									else if (val.trim().length < 3) setError(k, 'Nome deve ter pelo menos 3 caracteres.');
-									else clearError(k);
-								} else if (k === 'email') {
-									var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-									if (!val.trim()) setError(k, 'O e-mail é obrigatório.');
-									else if (!re.test(val.trim())) setError(k, 'Insira um e-mail válido.');
-									else clearError(k);
-								} else if (k === 'senha') {
-									if (!val) setError(k, 'A senha é obrigatória.');
-									else if (val.length < 6) setError(k, 'A senha deve ter pelo menos 6 caracteres.');
-									else clearError(k);
-									if (fields.confirma.el.value) validateField('confirma');
-								} else if (k === 'confirma') {
-									if (!val) setError(k, 'Por favor, confirme sua senha.');
-									else if (val !== fields.senha.el.value) setError(k, 'As senhas não coincidem.');
-									else clearError(k);
-								}
-							}
+							setTimeout(function () { window.location.href = 'login.html'; }, 3000);
+						});
+					}
 
-							function validateAll() {
-								['nome','email','senha','confirma'].forEach(validateField);
-								return !document.querySelector('#form-register .input-error');
-							}
+					if (document.readyState !== 'loading') init();
+					else document.addEventListener('DOMContentLoaded', init);
+				})();
 
-							if (form) {
-								if (document.readyState !== 'loading') init();
-								else document.addEventListener('DOMContentLoaded', init);
-								form.addEventListener('submit', function(e) {
-									if (!validateAll()) e.preventDefault();
-								});
-							}
-						})();
 						</script>
 					</div>
 				</div>
@@ -451,5 +564,6 @@
 	<script src="js/onepage-nav.min.js"></script>
 	<script src="js/easing.js"></script>
 	<script src="js/active.js"></script>
+	<script src="js/cart.js"></script>
 </body>
 </html>
