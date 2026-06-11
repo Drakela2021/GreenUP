@@ -1,0 +1,1899 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<!-- Meta Tag -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name='copyright' content=''>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<!-- Title Tag  -->
+    <title>GreenUP</title>
+	<!-- Favicon -->
+	<link rel="icon" type="image/png" href="images/icon-greenup.png">
+	<!-- Web Font -->
+	<link href="https://fonts.googleapis.com/css?family=Poppins:200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" rel="stylesheet">
+	
+	<!-- StyleSheet -->
+	
+	<!-- Bootstrap -->
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<!-- Magnific Popup -->
+    <link rel="stylesheet" href="css/magnific-popup.min.css">
+	<!-- Font Awesome -->
+    <link rel="stylesheet" href="css/font-awesome.css">
+	<!-- Fancybox -->
+	<link rel="stylesheet" href="css/jquery.fancybox.min.css">
+	<!-- Themify Icons -->
+    <link rel="stylesheet" href="css/themify-icons.css">
+	<!-- Nice Select CSS -->
+    <link rel="stylesheet" href="css/niceselect.css">
+	<!-- Animate CSS -->
+    <link rel="stylesheet" href="css/animate.css">
+	<!-- Flex Slider CSS -->
+    <link rel="stylesheet" href="css/flex-slider.min.css">
+	<!-- Owl Carousel -->
+    <link rel="stylesheet" href="css/owl-carousel.css">
+	<!-- Slicknav -->
+    <link rel="stylesheet" href="css/slicknav.min.css">
+	
+	<!-- Eshop StyleSheet -->
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+	<!-- Color CSS -->
+	<link rel="stylesheet" href="css/color/color1.css">
+	<!-- GreenUp Custom -->
+	<link rel="stylesheet" href="css/greenup-custom.css">
+	<!--<link rel="stylesheet" href="css/color/color2.css">-->
+	<!--<link rel="stylesheet" href="css/color/color3.css">-->
+	<!--<link rel="stylesheet" href="css/color/color4.css">-->
+	<!--<link rel="stylesheet" href="css/color/color5.css">-->
+	<!--<link rel="stylesheet" href="css/color/color6.css">-->
+	<!--<link rel="stylesheet" href="css/color/color7.css">-->
+	<!--<link rel="stylesheet" href="css/color/color8.css">-->
+	<!--<link rel="stylesheet" href="css/color/color9.css">-->
+	<!--<link rel="stylesheet" href="css/color/color10.css">-->
+	<!--<link rel="stylesheet" href="css/color/color11.css">-->
+	<!--<link rel="stylesheet" href="css/color/color12.css">-->
+
+	<link rel="stylesheet" href="#" id="colors">
+
+	<style>
+		/* Nav Área ADM */
+		.nav-item-adm {
+			margin-left: 12px;
+			display: flex;
+			align-items: center;
+		}
+		.nav-item-adm > a {
+			background: #2e7d32 !important;
+			color: #fff !important;
+			border: 2px solid #2e7d32 !important;
+			border-radius: 20px !important;
+			padding: 5px 18px !important;
+			font-weight: 700 !important;
+			font-size: 0.85rem !important;
+			letter-spacing: 0.03em !important;
+			transition: all 0.25s !important;
+			line-height: 1.5 !important;
+		}
+		.nav-item-adm > a:hover {
+			background: transparent !important;
+			color: #2e7d32 !important;
+		}
+		/* Banner Área Administrativa */
+		.adm-access-banner {
+			background: linear-gradient(135deg, #1b5e20, #388e3c);
+			padding: 38px 0;
+		}
+		.adm-access-banner .inner {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			flex-wrap: wrap;
+			gap: 16px;
+		}
+		.adm-access-banner h3 {
+			color: #fff;
+			margin: 0;
+			font-size: 1.35rem;
+			font-weight: 700;
+		}
+		.adm-access-banner p {
+			color: rgba(255,255,255,0.82);
+			margin: 5px 0 0;
+			font-size: 0.93rem;
+		}
+		.adm-access-banner .btn-adm {
+			background: #fff;
+			color: #1b5e20;
+			border: 2px solid #fff;
+			border-radius: 25px;
+			padding: 10px 30px;
+			font-weight: 700;
+			font-size: 0.93rem;
+			text-decoration: none;
+			white-space: nowrap;
+			transition: all 0.25s;
+			display: inline-block;
+		}
+		.adm-access-banner .btn-adm:hover {
+			background: transparent;
+			color: #fff;
+			text-decoration: none;
+		}
+
+		/* ── Features strip ───────────────────────────────────── */
+		.gup-feature-strip {
+			background: #fff;
+			border-bottom: 2px solid #c8e6c9;
+			padding: 16px 0;
+		}
+		.gup-feature-strip .feature-box {
+			display: flex;
+			align-items: center;
+			gap: 14px;
+			padding: 10px 14px;
+			border-radius: 12px;
+			transition: background .25s;
+		}
+		.gup-feature-strip .feature-box:hover { background: #f1f8e9; }
+		.gup-feature-strip .fi { font-size: 30px; flex-shrink: 0; }
+		.gup-feature-strip h5 { font-size: 0.87rem; font-weight: 700; color: #1b5e20; margin: 0 0 2px; }
+		.gup-feature-strip p  { font-size: 0.76rem; color: #777; margin: 0; }
+
+		/* ── Product area background ──────────────────────────── */
+		.product-area.section { background: linear-gradient(180deg,#f9fdf5 0%,#fff 100%); }
+
+		/* ── Product card enhancements ────────────────────────── */
+		.single-product .product-content {
+			border-top: 3px solid transparent;
+			transition: border-top-color .25s;
+		}
+		.single-product:hover .product-content { border-top-color: #388E3C; }
+
+		/* ── "Ver todos" button ───────────────────────────────── */
+		.view-all-wrap {
+			text-align: center;
+			padding: 28px 0 8px;
+		}
+		.view-all-wrap a {
+			display: inline-block;
+			background: linear-gradient(135deg,#2e7d32,#388E3C);
+			color: #fff !important;
+			border-radius: 30px;
+			padding: 13px 44px;
+			font-size: 0.92rem;
+			font-weight: 700;
+			letter-spacing: 0.04em;
+			text-decoration: none;
+			box-shadow: 0 4px 18px rgba(46,125,50,.3);
+			transition: all .3s;
+		}
+		.view-all-wrap a:hover {
+			background: linear-gradient(135deg,#1b5e20,#2e7d32);
+			box-shadow: 0 6px 26px rgba(27,94,32,.45);
+			transform: translateY(-2px);
+			color: #fff !important;
+		}
+
+		/* ── Seção de localização / mapa ──────────────────────── */
+		.location-section { padding: 60px 0; background: #f1f8e9; }
+		.location-section .section-title { text-align: center; margin-bottom: 36px; }
+		.location-section .section-title h2 { color: #1B5E20; font-size: 1.8rem; font-weight: 700; }
+		.location-section .section-title p { color: #666; font-size: 15px; }
+		.location-section .map-wrap {
+			border-radius: 18px; overflow: hidden;
+			box-shadow: 0 6px 30px rgba(27,94,32,.15);
+			border: 3px solid #a5d6a7;
+		}
+		.location-section .map-wrap iframe { display: block; }
+		.location-info-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+			gap: 20px; margin-top: 32px;
+		}
+		.location-info-card {
+			background: #fff; border-radius: 12px; padding: 20px;
+			text-align: center; box-shadow: 0 2px 10px rgba(27,94,32,.08);
+			border-top: 3px solid #4CAF50;
+		}
+		.location-info-card i { font-size: 24px; color: #2E7D32; display: block; margin-bottom: 10px; }
+		.location-info-card h5 { font-size: 13px; color: #888; font-weight: 600; text-transform: uppercase; margin: 0 0 4px; }
+		.location-info-card p { font-size: 14px; color: #333; margin: 0; line-height: 1.5; }
+	</style>
+
+</head>
+<body class="js">
+	
+	<!-- Pré-carregador -->
+	<div class="preloader">
+		<div class="preloader-inner">
+			<div class="preloader-icon">
+				<span></span>
+				<span></span>
+			</div>
+		</div>
+	</div>
+	<!-- Fim do Pré-carregador -->
+	
+	<!-- Cabeçalho -->
+	<header class="header shop v3">
+		<!-- Barra Superior -->
+		<div class="topbar">
+			<div class="container">
+				<div class="inner-content">
+					<div class="row">
+						<div class="col-lg-4 col-md-12 col-12">
+							<!-- Topo Esquerdo -->
+							<div class="top-left">
+								<ul class="list-main">
+									<li><i class="ti-headphone-alt"></i> +0123 456 789</li>
+									<li><i class="ti-email"></i> suporte@greenup.com</li>
+								</ul>
+							</div>
+							<!--/ Fim Topo Esquerdo -->
+						</div>
+						<div class="col-lg-8 col-md-12 col-12">
+							<!-- Topo Direito -->
+							<div class="right-content">
+								<ul class="list-main">
+									<li><i class="ti-location-pin"></i> <a href="#mapa-section">Localização</a></li>
+									<li><i class="ti-user"></i> <a href="#">Minha Conta</a></li>
+									<li><i class="ti-power-off"></i><a href="login.html">Entrar</a></li>
+								</ul>
+							</div>
+							<!-- Fim Topo Direito -->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Fim da Barra Superior -->
+		<div class="middle-inner">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-2 col-md-2 col-12">
+						<!-- Logo -->
+						<div class="logo">
+							<a href="greenup.html"><img src="images/green_up-removebg-preview (2).png" alt="logo"></a>
+						</div>
+						<!--/ Fim Logo -->
+						<!-- Formulário de Busca -->
+						<div class="search-top">
+							<div class="top-search"><a href="#0"><i class="ti-search"></i></a></div>
+							<!-- Formulário de Busca -->
+							<div class="search-top">
+								<form class="search-form">
+									<input type="text" placeholder="Pesquisar aqui..." name="search">
+									<button value="search" type="submit"><i class="ti-search"></i></button>
+								</form>
+							</div>
+							<!--/ Fim Formulário de Busca -->
+						</div>
+						<!--/ Fim Formulário de Busca -->
+						<div class="mobile-nav"></div>
+					</div>
+					<div class="col-lg-8 col-md-7 col-12">
+						<div class="search-bar-top">
+							<div class="search-bar">
+								<select>
+									<option selected="selected">Categorias</option>
+									<option>Legumes</option>
+									<option>Frutas</option>
+									<option>Verduras</option>
+								</select>
+								<form>
+									<input name="search" placeholder="Pesquisar produtos aqui....." type="search">
+									<button class="btnn"><i class="ti-search"></i></button>
+								</form>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-2 col-md-3 col-12">
+						<div class="right-bar">
+							<!-- Ícones -->
+							<div class="sinlge-bar">
+								<a href="#" class="single-icon"><i class="fa fa-user-circle-o" aria-hidden="true"></i></a>
+							</div>
+							<div class="sinlge-bar shopping">
+								<a href="#" class="single-icon"><i class="ti-bag"></i> <span class="total-count">2</span></a>
+								<!-- Carrinho de Compras -->
+								<div class="shopping-item">
+									<div class="dropdown-cart-header">
+										<span>2 Itens</span>
+										<a href="#">Ver Carrinho</a>
+									</div>
+									<ul class="shopping-list">
+										<li>
+											<a href="#" class="remove" title="Remover este item"><i class="fa fa-remove"></i></a>
+											<a class="cart-img" href="#"><img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=70&h=70&fit=crop" alt="#"></a>
+											<h4><a href="#">Manga Tommy (un)</a></h4>
+											<p class="quantity">1x - <span class="amount">R$ 3,50</span></p>
+										</li>
+										<li>
+											<a href="#" class="remove" title="Remover este item"><i class="fa fa-remove"></i></a>
+											<a class="cart-img" href="#"><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=70&h=70&fit=crop" alt="#"></a>
+											<h4><a href="#">Melancia (un)</a></h4>
+											<p class="quantity">1x - <span class="amount">R$ 18,90</span></p>
+										</li>
+									</ul>
+									<div class="bottom">
+										<div class="total">
+											<span>Total</span>
+											<span class="total-amount">R$ 22,40</span>
+										</div>
+										<a href="checkout.html" class="btn animate">Finalizar Compra</a>
+									</div>
+								</div>
+								<!--/ Fim Carrinho de Compras -->
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Menu de Navegação -->
+		<div class="header-inner">
+			<div class="container">
+				<div class="cat-nav-head">
+					<div class="row">
+						<div class="col-12">
+							<div class="menu-area">
+								<!-- Menu Principal -->
+								<nav class="navbar navbar-expand-lg">
+									<div class="navbar-collapse">	
+										<div class="nav-inner">	
+											<ul class="nav main-menu menu navbar-nav">
+												<li class="active"><a href="greenup.html">Início</a>
+												</li>
+												<li><a href="produto.html">Produtos</a></li>												
+
+												<li><a href="about-us.html">Sobre Nós<i class=""></i></a>
+												</li>
+												<li><a href="contact.html">Contatos</a></li>
+												<li class="nav-item-adm"><a href="/" target="_blank">Área ADM</a></li>
+											</ul>
+										</div>
+									</div>
+								</nav>
+								<!--/ Fim Menu Principal -->	
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!--/ Fim Menu de Navegação -->
+	</header>
+	<!--/ Fim Cabeçalho -->
+	
+	<!-- Área Hero -->
+	<section class="hero-area4">
+		<div class="container">
+			<div class="row">
+				<div class="col-12">
+					<div class="home-slider-4">
+						<div class="big-content" style="background-image: url('https://images.unsplash.com/photo-1657373373851-e5a173e3602b?w=1160&h=560&fit=crop');">
+							<div class="inner">
+								<h4 class="title" style="color: white;">Melhores <br> Ofertas <br> Para Você</h4>
+								<p class="des" style="color: rgb(216, 216, 216);">Produtos frescos e selecionados <br> Cuidando da sua saúde todos os dias <br> GreenUp: viver bem começa aqui</p>
+							</div>
+						</div>
+						<div class="big-content" style="background-image: url('https://images.unsplash.com/photo-1631209121750-a9f656d28f46?w=1160&h=560&fit=crop');">
+							<div class="inner">
+								<h4 class="title" style="color: white;">Vida <br> Saudável <br> é na GreenUp</h4>
+								<p class="des" style="color: white;">Faça sua feirinha <br> Viva de forma mais leve e saudável<br>Transforme seus hábitos <br> Seja sua melhor versão</p>
+							</div>
+						</div>
+						<div class="big-content" style="background-image: url('https://images.unsplash.com/photo-1581791122129-0d4fe2c9eaff?w=1160&h=560&fit=crop');">
+							<div class="inner">
+								<h4 class="title" style="color: white;">Viva melhor todos os dias <br> com mais saúde <br> e energia</h4>
+									<p class="des" style="color: white;">Produtos naturais e frescos escolhidos para você.<br>Mais qualidade de vida com sabor e equilíbrio.<br>GreenUp: o cuidado que você merece!</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!--/ Fim Área Hero -->
+
+	<!-- Features Strip -->
+	<div class="gup-feature-strip">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-3 col-md-6 col-6">
+					<div class="feature-box">
+						<div class="fi">🚚</div>
+						<div>
+							<h5>Entrega Rápida</h5>
+							<p>Pedidos acima de R$ 50</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6 col-6">
+					<div class="feature-box">
+						<div class="fi">🌱</div>
+						<div>
+							<h5>100% Natural</h5>
+							<p>Direto dos produtores</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6 col-6">
+					<div class="feature-box">
+						<div class="fi">⭐</div>
+						<div>
+							<h5>Qualidade Garantida</h5>
+							<p>Produtos selecionados</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6 col-6">
+					<div class="feature-box">
+						<div class="fi">🔒</div>
+						<div>
+							<h5>Pagamento Seguro</h5>
+							<p>Compra 100% protegida</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- Fim Features Strip -->
+
+<!-- Área de Produtos -->
+    <div class="product-area section">
+            <div class="container">
+				<div class="row">
+					<div class="col-12">
+						<div class="section-title">
+							<h2>Produtos em Destaque</h2>
+						</div>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-12">
+						<div class="product-info">
+							<div class="nav-main">
+								<!-- Abas de Navegação -->
+								<ul class="nav nav-tabs" id="myTab" role="tablist">
+									<li class="nav-item"><a class="nav-link active" data-toggle="tab" href="#man" role="tab">Frutas</a></li>
+									<li class="nav-item"><a class="nav-link" data-toggle="tab" href="#women" role="tab">Verduras</a></li>
+									<li class="nav-item"><a class="nav-link" data-toggle="tab" href="#kids" role="tab">Legumes</a></li>
+									<li class="nav-item"><a class="nav-link" data-toggle="tab" href="#accessories" role="tab">Temperos</a></li>
+									<li class="nav-item"><a class="nav-link" data-toggle="tab" href="#essential" role="tab">Orgânicos</a></li>
+									<li class="nav-item"><a class="nav-link" data-toggle="tab" href="#prices" role="tab">Ofertas</a></li>
+								</ul>
+								<!--/ Fim Abas de Navegação -->
+							</div>
+							<div class="tab-content" id="myTabContent">
+<!-- Início Aba Frutas -->
+<div class="tab-pane fade show active" id="man" role="tabpanel">
+	<div class="tab-single">
+		<div class="row">
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=550&h=750&fit=crop" alt="Banana-Prata">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=550&h=750&fit=crop" alt="Banana-Prata">
+						</a>
+						<div class="button-head">
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Banana-Prata (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 4,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=550&h=750&fit=crop" alt="Maçã Fuji">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=550&h=750&fit=crop" alt="Maçã Fuji">
+						</a>
+						<div class="button-head">
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Maçã Fuji (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 8,90</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=550&h=750&fit=crop" alt="Manga Tommy">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=550&h=750&fit=crop" alt="Manga Tommy">
+						</a>
+						<div class="button-head">
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Manga Tommy (un)</a></h3>
+						<div class="product-price">
+							<span>R$ 3,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=550&h=750&fit=crop" alt="Uva Itália">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=550&h=750&fit=crop" alt="Uva Itália">
+							<span class="new">Novo</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Uva Itália (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 12,90</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1547514701-42782101795e?w=550&h=750&fit=crop" alt="Laranja Pera">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1547514701-42782101795e?w=550&h=750&fit=crop" alt="Laranja Pera">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Laranja Pera (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 3,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=550&h=750&fit=crop" alt="Melancia">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=550&h=750&fit=crop" alt="Melancia">
+							<span class="price-dec">20% Off</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Melancia (un)</a></h3>
+						<div class="product-price">
+							<span>R$ 18,90</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?w=550&h=750&fit=crop" alt="Abacaxi Pérola">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1589820296156-2454bb8a6ad1?w=550&h=750&fit=crop" alt="Abacaxi Pérola">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Abacaxi Pérola (un)</a></h3>
+						<div class="product-price">
+							<span>R$ 6,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=550&h=750&fit=crop" alt="Morango">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=550&h=750&fit=crop" alt="Morango">
+							<span class="out-of-stock">Promoção</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Morango (bandeja 300g)</a></h3>
+						<div class="product-price">
+							<span class="old">R$ 9,90</span>
+							<span>R$ 7,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--/ Fim Aba Frutas -->
+
+<!-- Início Aba Verduras -->
+<div class="tab-pane fade" id="women" role="tabpanel">
+	<div class="tab-single">
+		<div class="row">
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=550&h=750&fit=crop" alt="Alface Crespa">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=550&h=750&fit=crop" alt="Alface Crespa">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Alface Crespa (un)</a></h3>
+						<div class="product-price">
+							<span>R$ 2,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=550&h=750&fit=crop" alt="Rúcula">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1574316071802-0d684efa7bf5?w=550&h=750&fit=crop" alt="Rúcula">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Rúcula (maço)</a></h3>
+						<div class="product-price">
+							<span>R$ 3,00</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=550&h=750&fit=crop" alt="Espinafre">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=550&h=750&fit=crop" alt="Espinafre">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Espinafre (maço)</a></h3>
+						<div class="product-price">
+							<span>R$ 3,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?w=550&h=750&fit=crop" alt="Couve-Manteiga">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?w=550&h=750&fit=crop" alt="Couve-Manteiga">
+							<span class="new">Novo</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Couve-Manteiga (maço)</a></h3>
+						<div class="product-price">
+							<span>R$ 2,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1652250875890-2a2b4c5fbb94?w=550&h=750&fit=crop&q=80" alt="Acelga">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1652250875890-2a2b4c5fbb94?w=550&h=750&fit=crop&q=80" alt="Acelga">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Acelga (maço)</a></h3>
+						<div class="product-price">
+							<span>R$ 3,20</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1623212037571-c0747fafb6a6?w=550&h=750&fit=crop&q=80" alt="Agrião">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1623212037571-c0747fafb6a6?w=550&h=750&fit=crop&q=80" alt="Agrião">
+							<span class="price-dec">15% Off</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Agrião (maço)</a></h3>
+						<div class="product-price">
+							<span>R$ 3,00</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=550&h=750&fit=crop" alt="Repolho Verde">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=550&h=750&fit=crop" alt="Repolho Verde">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Repolho Verde (un)</a></h3>
+						<div class="product-price">
+							<span>R$ 4,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=550&h=750&fit=crop" alt="Brócolis">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=550&h=750&fit=crop" alt="Brócolis">
+							<span class="out-of-stock">Promoção</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Brócolis (maço)</a></h3>
+						<div class="product-price">
+							<span class="old">R$ 5,90</span>
+							<span>R$ 4,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--/ Fim Aba Verduras -->
+
+<!-- Início Aba Legumes -->
+<div class="tab-pane fade" id="kids" role="tabpanel">
+	<div class="tab-single">
+		<div class="row">
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1561136594-7f68413baa99?w=550&h=750&fit=crop" alt="Tomate Salada">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1561136594-7f68413baa99?w=550&h=750&fit=crop" alt="Tomate Salada">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Tomate Salada (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 6,90</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=550&h=750&fit=crop" alt="Cenoura">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=550&h=750&fit=crop" alt="Cenoura">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Cenoura (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 4,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1730202351667-a4599d13a92c?w=550&h=750&fit=crop&q=80" alt="Abobrinha">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1730202351667-a4599d13a92c?w=550&h=750&fit=crop&q=80" alt="Abobrinha">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Abobrinha (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 5,90</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1757513671720-e95bb606ac82?w=550&h=750&fit=crop&q=80" alt="Beterraba">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1757513671720-e95bb606ac82?w=550&h=750&fit=crop&q=80" alt="Beterraba">
+							<span class="new">Novo</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Beterraba (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 4,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=550&h=750&fit=crop" alt="Pepino Japonês">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=550&h=750&fit=crop" alt="Pepino Japonês">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Pepino Japonês (un)</a></h3>
+						<div class="product-price">
+							<span>R$ 2,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1764621166189-1963035d6c04?w=550&h=750&fit=crop&q=80" alt="Chuchu">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1764621166189-1963035d6c04?w=550&h=750&fit=crop&q=80" alt="Chuchu">
+							<span class="price-dec">25% Off</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Chuchu (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 3,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1757283961570-682154747d9c?w=550&h=750&fit=crop&crop=center&q=80" alt="Mandioca">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1757283961570-682154747d9c?w=550&h=750&fit=crop&crop=center&q=80" alt="Mandioca">
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Mandioca (kg)</a></h3>
+						<div class="product-price">
+							<span>R$ 5,50</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-xl-3 col-lg-4 col-md-4 col-12">
+				<div class="single-product">
+					<div class="product-img">
+						<a href="produto.html">
+							<img class="default-img" src="https://images.unsplash.com/photo-1755636475526-4e5cbf65008e?w=550&h=750&fit=crop" alt="Batata-Doce">
+							<img class="hover-img" src="https://images.unsplash.com/photo-1755636475526-4e5cbf65008e?w=550&h=750&fit=crop" alt="Batata-Doce">
+							<span class="out-of-stock">Promoção</span>
+						</a>
+						<div class="button-head">
+							
+							<div class="product-action-2">
+								<a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+							</div>
+						</div>
+					</div>
+					<div class="product-content">
+						<h3><a href="produto.html">Batata-Doce (kg)</a></h3>
+						<div class="product-price">
+							<span class="old">R$ 7,90</span>
+							<span>R$ 5,99</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--/ Fim Aba Legumes -->
+								<!-- Início Aba Temperos -->
+<div class="tab-pane fade" id="accessories" role="tabpanel">
+    <div class="tab-single">
+        <div class="row">
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1612823711171-e296662098fa?w=550&h=750&fit=crop&q=80" alt="Alho Nacional">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1612823711171-e296662098fa?w=550&h=750&fit=crop&q=80" alt="Alho Nacional">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Alho Nacional (100g)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 4,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1508747703725-719777637510?w=550&h=750&fit=crop" alt="Cebola">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1508747703725-719777637510?w=550&h=750&fit=crop&q=80" alt="Cebola">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Cebola (kg)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 3,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1721117090894-029c81cf0758?w=550&h=750&fit=crop&q=80" alt="Salsinha">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1721117090894-029c81cf0758?w=550&h=750&fit=crop&q=80" alt="Salsinha">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Salsinha (maço)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 1,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1607767582993-8431e01b0952?w=550&h=750&fit=crop&q=80" alt="Coentro">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1607767582993-8431e01b0952?w=550&h=750&fit=crop&q=80" alt="Coentro">
+                            <span class="new">Novo</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Coentro (maço)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 1,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1658867459565-3c8b4bbc9cb0?w=550&h=750&fit=crop&q=80" alt="Cebolinha">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1658867459565-3c8b4bbc9cb0?w=550&h=750&fit=crop&q=80" alt="Cebolinha">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Cebolinha (maço)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 1,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1566045023256-fb2339a82526?w=550&h=750&fit=crop&crop=center&q=80" alt="Pimenta Dedo-de-Moça">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1566045023256-fb2339a82526?w=550&h=750&fit=crop&crop=center&q=80" alt="Pimenta Dedo-de-Moça">
+                            <span class="price-dec">10% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Pimenta Dedo-de-Moça (100g)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 3,50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://plus.unsplash.com/premium_photo-1673264299391-8ca6b2b1a667?w=550&h=750&fit=crop&q=80" alt="Manjericão">
+                            <img class="hover-img" src="https://plus.unsplash.com/premium_photo-1673264299391-8ca6b2b1a667?w=550&h=750&fit=crop&q=80" alt="Manjericão">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Manjericão (vaso)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 7,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1741517802684-ba07c444a5d2?w=550&h=750&fit=crop&q=80" alt="Gengibre">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1741517802684-ba07c444a5d2?w=550&h=750&fit=crop&q=80" alt="Gengibre">
+                            <span class="out-of-stock">Promoção</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Gengibre (200g)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 6,90</span>
+                            <span>R$ 5,50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/ Fim Aba Temperos -->
+
+<!-- Início Aba Orgânicos -->
+<div class="tab-pane fade" id="essential" role="tabpanel">
+    <div class="tab-single">
+        <div class="row">
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1621872320280-10fbec0c171c?w=550&h=750&fit=crop&q=80" alt="Tomate Orgânico">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1621872320280-10fbec0c171c?w=550&h=750&fit=crop&q=80" alt="Tomate Orgânico">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Tomate Orgânico (kg)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 11,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=550&h=750&fit=crop" alt="Alface Orgânica">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=550&h=750&fit=crop&q=80" alt="Alface Orgânica">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Alface Orgânica (un)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 4,50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=550&h=750&fit=crop" alt="Cenoura Orgânica">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=550&h=750&fit=crop&q=80" alt="Cenoura Orgânica">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Cenoura Orgânica (kg)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 8,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=550&h=750&fit=crop" alt="Banana Orgânica">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=550&h=750&fit=crop&q=80" alt="Banana Orgânica">
+                            <span class="new">Novo</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Banana Orgânica (kg)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 9,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1755636475526-4e5cbf65008e?w=550&h=750&fit=crop&q=80" alt="Batata-Doce Orgânica">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1755636475526-4e5cbf65008e?w=550&h=750&fit=crop&q=80" alt="Batata-Doce Orgânica">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Batata-Doce Orgânica (kg)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 10,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1757812807879-cc81e86d52c9?w=550&h=750&fit=crop&crop=center&q=80" alt="Abobrinha Orgânica">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1757812807879-cc81e86d52c9?w=550&h=750&fit=crop&crop=center&q=80" alt="Abobrinha Orgânica">
+                            <span class="price-dec">10% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Abobrinha Orgânica (kg)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 9,50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=550&h=750&fit=crop" alt="Morango Orgânico">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=550&h=750&fit=crop&q=80" alt="Morango Orgânico">
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Morango Orgânico (300g)</a></h3>
+                        <div class="product-price">
+                            <span>R$ 13,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=550&h=750&fit=crop" alt="Mix Salada Orgânica">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=550&h=750&fit=crop&q=80" alt="Mix Salada Orgânica">
+                            <span class="out-of-stock">Promoção</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Mix Salada Orgânica (200g)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 12,90</span>
+                            <span>R$ 10,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/ Fim Aba Orgânicos -->
+
+<!-- Início Aba Ofertas -->
+<div class="tab-pane fade" id="prices" role="tabpanel">
+    <div class="tab-single">
+        <div class="row">
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=550&h=750&fit=crop" alt="Banana-Prata">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=550&h=750&fit=crop&q=80" alt="Banana-Prata">
+                            <span class="price-dec">30% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Banana-Prata (kg)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 6,99</span>
+                            <span>R$ 4,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1561136594-7f68413baa99?w=550&h=750&fit=crop" alt="Tomate Salada">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1561136594-7f68413baa99?w=550&h=750&fit=crop" alt="Tomate Salada">
+                            <span class="price-dec">20% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Tomate Salada (kg)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 8,50</span>
+                            <span>R$ 6,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=550&h=750&fit=crop" alt="Melancia">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=550&h=750&fit=crop" alt="Melancia">
+                            <span class="price-dec">25% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Melancia (un)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 24,90</span>
+                            <span>R$ 18,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=550&h=750&fit=crop" alt="Alface Crespa">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=550&h=750&fit=crop&q=80" alt="Alface Crespa">
+                            <span class="price-dec">15% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Alface Crespa (un)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 2,99</span>
+                            <span>R$ 2,50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=550&h=750&fit=crop" alt="Brócolis">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=550&h=750&fit=crop&q=80" alt="Brócolis">
+                            <span class="price-dec">30% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Brócolis (maço)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 7,00</span>
+                            <span>R$ 4,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1547514701-42782101795e?w=550&h=750&fit=crop" alt="Laranja Pera">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1547514701-42782101795e?w=550&h=750&fit=crop&q=80" alt="Laranja Pera">
+                            <span class="price-dec">20% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Laranja Pera (kg)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 4,99</span>
+                            <span>R$ 3,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=550&h=750&fit=crop" alt="Abacaxi Pérola">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=550&h=750&fit=crop&q=80" alt="Abacaxi Pérola">
+                            <span class="price-dec">15% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Abacaxi Pérola (un)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 8,50</span>
+                            <span>R$ 6,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-3 col-lg-4 col-md-4 col-12">
+                <div class="single-product">
+                    <div class="product-img">
+                        <a href="produto.html">
+                            <img class="default-img" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=550&h=750&fit=crop" alt="Morango">
+                            <img class="hover-img" src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=550&h=750&fit=crop&q=80" alt="Morango">
+                            <span class="price-dec">20% Off</span>
+                        </a>
+                        <div class="button-head">
+                            
+                            <div class="product-action-2">
+                                <a title="Adicionar ao carrinho" href="cart.html">Adicionar ao carrinho</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <h3><a href="produto.html">Morango (bandeja 300g)</a></h3>
+                        <div class="product-price">
+                            <span class="old">R$ 9,90</span>
+                            <span>R$ 7,99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/ Fim Aba Ofertas -->
+							</div>
+						</div>
+					</div>
+				</div>
+            </div>
+    </div>
+	<!-- Ver Todos os Produtos -->
+	<div class="view-all-wrap">
+		<a href="produto.html">Ver Todos os Produtos &rarr;</a>
+	</div>
+	<!-- Fim Área de Produtos -->
+
+	<!-- Banner Área Administrativa -->
+	<section class="adm-access-banner">
+		<div class="container">
+			<div class="inner">
+				<div>
+					<h3>Área Administrativa GreenUp</h3>
+					<p>Gerencie produtos, clientes e fornecedores do sistema</p>
+				</div>
+				<a href="/" target="_blank" class="btn-adm">Acessar Painel ADM</a>
+			</div>
+		</div>
+	</section>
+	<!-- Fim Banner Área Administrativa -->
+
+	<!-- Seção Localização / Mapa -->
+	<section class="location-section" id="mapa-section">
+		<div class="container">
+			<div class="section-title">
+				<h2><i class="ti-location-pin" style="color:#2E7D32;margin-right:8px;"></i>Como Nos Encontrar</h2>
+				<p>Venha nos visitar! Estamos na Vila Madalena, coração de São Paulo.</p>
+			</div>
+			<div class="map-wrap">
+				<iframe
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197437065894!2d-46.69278682386009!3d-23.550820260836017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce578da68f4861%3A0x19be1aadb6e97ad9!2sVila%20Madalena%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+					width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"
+					referrerpolicy="no-referrer-when-downgrade" title="GreenUp no Maps">
+				</iframe>
+			</div>
+			<div class="location-info-grid">
+				<div class="location-info-card">
+					<i class="ti-location-pin"></i>
+					<h5>Endereço</h5>
+					<p>Rua do Limão, 123<br>Vila Madalena – SP</p>
+				</div>
+				<div class="location-info-card">
+					<i class="ti-mobile"></i>
+					<h5>Telefone</h5>
+					<p>+55 (11) 91234-5678<br>+55 (11) 3456-7890</p>
+				</div>
+				<div class="location-info-card">
+					<i class="ti-alarm-clock"></i>
+					<h5>Horário de Atendimento</h5>
+					<p>Seg – Sex: 7h às 19h<br>Sáb – Dom: 7h às 15h</p>
+				</div>
+				<div class="location-info-card">
+					<i class="ti-truck"></i>
+					<h5>Entrega</h5>
+					<p>Entrega em São Paulo<br>Pedidos acima de R$ 50</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- Fim Seção Localização -->
+
+	<!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Fechar"><span class="ti-close" aria-hidden="true"></span></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row no-gutters">
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                                <!-- Galeria do Produto -->
+								<div class="product-gallery">
+									<div class="quickview-slider-active">
+										<div class="single-slider">
+											<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=569&h=528&fit=crop" alt="#">
+										</div>
+										<div class="single-slider">
+											<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=569&h=528&fit=crop" alt="#">
+										</div>
+										<div class="single-slider">
+											<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=569&h=528&fit=crop" alt="#">
+										</div>
+										<div class="single-slider">
+											<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=569&h=528&fit=crop" alt="#">
+										</div>
+									</div>
+								</div>
+								<!-- Fim Galeria do Produto -->
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-xs-12">
+                            <div class="quickview-content">
+                                <h2>Produto GreenUp</h2>
+                                <div class="quickview-ratting-review">
+                                    <div class="quickview-ratting-wrap">
+                                        <div class="quickview-ratting">
+                                            <i class="yellow fa fa-star"></i>
+                                            <i class="yellow fa fa-star"></i>
+                                            <i class="yellow fa fa-star"></i>
+                                            <i class="yellow fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </div>
+                                        <a href="#"> (Avaliações de clientes)</a>
+                                    </div>
+                                    <div class="quickview-stock">
+                                        <span><i class="fa fa-check-circle-o"></i> Em estoque</span>
+                                    </div>
+                                </div>
+                                <h3>Consulte o preço</h3>
+                                <div class="quickview-peragraph">
+                                    <p>Produto fresco e selecionado, direto do produtor para a sua mesa. Qualidade GreenUp garantida.</p>
+                                </div>
+                                <div class="quantity">
+                                    <div class="input-group">
+                                        <div class="button minus">
+                                            <button type="button" class="btn btn-primary btn-number" disabled="disabled" data-type="minus" data-field="quant[1]">
+                                                <i class="ti-minus"></i>
+                                            </button>
+                                        </div>
+                                        <input type="text" name="quant[1]" class="input-number" data-min="1" data-max="1000" value="1">
+                                        <div class="button plus">
+                                            <button type="button" class="btn btn-primary btn-number" data-type="plus" data-field="quant[1]">
+                                                <i class="ti-plus"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="add-to-cart">
+                                    <a href="#" class="btn">Adicionar ao carrinho</a>
+                                    <a href="#" class="btn min"><i class="ti-heart"></i></a>
+                                </div>
+                                <div class="default-social">
+                                    <h4 class="share-now">Compartilhar:</h4>
+                                    <ul>
+                                        <li><a class="facebook" href="#"><i class="fa fa-facebook"></i></a></li>
+                                        <li><a class="twitter" href="#"><i class="fa fa-twitter"></i></a></li>
+                                        <li><a class="youtube" href="#"><i class="fa fa-instagram"></i></a></li>
+                                        <li><a class="dribbble" href="#"><i class="fa fa-whatsapp"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <!-- Fim Modal -->
+	
+	<!-- Rodapé -->
+	<footer class="footer">
+		<!-- Topo do Rodapé -->
+		<div class="footer-top section">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-5 col-md-6 col-12">
+						<!-- Widget Individual -->
+						<div class="single-footer about">
+							<div class="logo">
+								<a href="greenup.html"><img src="images/green_up-removebg-preview (2).png" alt="#" style="width: 200px;"></a>
+							</div>
+							<p class="text">Mais do que um hortifruti, buscamos ser referência em qualidade, confiança e bom atendimento, atendendo tanto consumidores finais quanto estabelecimentos comerciais.</p>
+							<p class="call">Tem dúvidas? Ligue 24h<span><a href="tel:123456789">+0123 456 789</a></span></p>
+						</div>
+						<!-- Fim Widget Individual -->
+					</div>
+					<div class="col-lg-2 col-md-6 col-12">
+						<!-- Widget Individual -->
+						<div class="single-footer links">
+							<h4>Informações</h4>
+							<ul>
+								<li><a href="about-us.html">Sobre Nós</a></li>
+								<li><a href="#">Perguntas Frequentes</a></li>
+								<li><a href="#">Termos e Condições</a></li>
+								<li><a href="contact.html">Fale Conosco</a></li>
+								<li><a href="#">Ajuda</a></li>
+							</ul>
+						</div>
+						<!-- Fim Widget Individual -->
+					</div>
+					<div class="col-lg-2 col-md-6 col-12">
+						<!-- Widget Individual -->
+						<div class="single-footer links">
+							<h4>Atendimento ao Cliente</h4>
+							<ul>
+								<li><a href="#">Formas de Pagamento</a></li>
+								<li><a href="#">Reembolso</a></li>
+								<li><a href="#">Devoluções</a></li>
+								<li><a href="#">Frete</a></li>
+								<li><a href="#">Política de Privacidade</a></li>
+							</ul>
+						</div>
+						<!-- Fim Widget Individual -->
+					</div>
+					<div class="col-lg-3 col-md-6 col-12">
+						<!-- Widget Individual -->
+						<div class="single-footer social">
+							<h4>Entre em Contato</h4>
+							<!-- Contato -->
+							<div class="contact">
+								<ul>
+									<li>Rua do Limão, 123 - São Paulo.</li>
+									<li>suporte@greenup.com</li>
+									<li>+0123 456 789</li>
+								</ul>
+							</div>
+							<!-- Fim Contato -->
+							<ul>
+								<li><a href="#"><i class="ti-facebook"></i></a></li>
+								<li><a href="#"><i class="ti-twitter"></i></a></li>
+								<li><a href="#"><i class="ti-flickr"></i></a></li>
+								<li><a href="#"><i class="ti-instagram"></i></a></li>
+							</ul>
+						</div>
+						<!-- Fim Widget Individual -->
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Fim Topo do Rodapé -->
+		<div class="copyright">
+			<div class="container">
+				<div class="inner">
+					<div class="row">
+						<div class="col-lg-6 col-12">
+							<div class="left">
+								<p>Copyright © 2026 <a href="#">soluTIon</a> - Todos os Direitos Reservados.</p>
+							</div>
+						</div>
+						<div class="col-lg-6 col-12">
+							<div class="right">
+								<img src="images/payments.png" alt="#">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+	<!-- /Fim Rodapé -->
+ 
+	<!-- Jquery -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.0.js"></script>
+	<script src="js/jquery-ui.min.js"></script>
+	<!-- Popper JS -->
+	<script src="js/popper.min.js"></script>
+	<!-- Bootstrap JS -->
+	<script src="js/bootstrap.min.js"></script>
+	<!-- Color JS -->
+	<script src="js/colors.js"></script>
+	<!-- Slicknav JS -->
+	<script src="js/slicknav.min.js"></script>
+	<!-- Owl Carousel JS -->
+	<script src="js/owl-carousel.js"></script>
+	<!-- Magnific Popup JS -->
+	<script src="js/magnific-popup.js"></script>
+	<!-- Fancybox JS -->
+	<script src="js/facnybox.min.js"></script>
+	<!-- Waypoints JS -->
+	<script src="js/waypoints.min.js"></script>
+	<!-- Countdown JS -->
+	<script src="js/finalcountdown.min.js"></script>
+	<!-- Nice Select JS -->
+	<script src="js/nicesellect.js"></script>
+	<!-- Ytplayer JS -->
+	<script src="js/ytplayer.min.js"></script>
+	<!-- Flex Slider JS -->
+	<script src="js/flex-slider.js"></script>
+	<!-- ScrollUp JS -->
+	<script src="js/scrollup.js"></script>
+	<!-- Onepage Nav JS -->
+	<script src="js/onepage-nav.min.js"></script>
+	<!-- Easing JS -->
+	<script src="js/easing.js"></script>
+	<!-- Active JS -->
+	<script src="js/active.js"></script>
+</body>
+</html>

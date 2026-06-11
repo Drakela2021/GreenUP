@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name='copyright' content=''>
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>GreenUP - Registrar</title>
+	<link rel="icon" type="image/png" href="images/icon-greenup.png">
+	<link href="https://fonts.googleapis.com/css?family=Poppins:200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="css/magnific-popup.min.css">
+	<link rel="stylesheet" href="css/font-awesome.css">
+	<link rel="stylesheet" href="css/jquery.fancybox.min.css">
+	<link rel="stylesheet" href="css/themify-icons.css">
+	<link rel="stylesheet" href="css/niceselect.css">
+	<link rel="stylesheet" href="css/animate.css">
+	<link rel="stylesheet" href="css/flex-slider.min.css">
+	<link rel="stylesheet" href="css/owl-carousel.css">
+	<link rel="stylesheet" href="css/slicknav.min.css">
+	<link rel="stylesheet" href="css/reset.css">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="css/responsive.css">
+	<link rel="stylesheet" href="css/color/color1.css">
+	<link rel="stylesheet" href="css/greenup-custom.css">
+	<link rel="stylesheet" href="#" id="colors">
+	<style>
+		.form-group input.input-error {
+			border: 2px solid #e53935 !important;
+			background-color: #fff5f5 !important;
+			box-shadow: 0 0 0 3px rgba(229,57,53,0.15) !important;
+		}
+		.form-group input.input-ok {
+			border: 2px solid #43a047 !important;
+			background-color: #f5fff5 !important;
+			box-shadow: 0 0 0 3px rgba(67,160,71,0.12) !important;
+		}
+		.form-group label.label-error { color: #e53935 !important; }
+		.field-error-msg {
+			display: none;
+			color: #e53935;
+			font-size: 0.82rem;
+			margin-top: 4px;
+			font-weight: 500;
+		}
+		.field-error-msg.visible { display: block; }
+		.alert-server-error {
+			background: #ffebee;
+			border: 1px solid #ef9a9a;
+			border-radius: 8px;
+			color: #c62828;
+			padding: 10px 14px;
+			font-size: 0.88rem;
+			margin-bottom: 14px;
+			text-align: center;
+			display: none;
+		}
+		.alert-server-error.visible { display: block; }
+	</style>
+</head>
+<body class="js">
+
+	<div class="preloader">
+		<div class="preloader-inner">
+			<div class="preloader-icon"><span></span><span></span></div>
+		</div>
+	</div>
+
+	<header class="header shop v3">
+		<div class="topbar">
+			<div class="container">
+				<div class="inner-content">
+					<div class="row">
+						<div class="col-lg-4 col-md-12 col-12">
+							<div class="top-left">
+								<ul class="list-main">
+									<li><i class="ti-headphone-alt"></i> +0123 456 789</li>
+									<li><i class="ti-email"></i> suporte@greenup.com</li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-lg-8 col-md-12 col-12">
+							<div class="right-content">
+								<ul class="list-main">
+									<li><i class="ti-location-pin"></i> Localização</li>
+									<li><i class="ti-user"></i> <a href="#">Minha Conta</a></li>
+									<li><i class="ti-power-off"></i><a href="login.html">Entrar</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="middle-inner">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-2 col-md-2 col-12">
+						<div class="logo">
+							<a href="greenup.html"><img src="images/green_up-removebg-preview (2).png" alt="logo"></a>
+						</div>
+						<div class="search-top">
+							<div class="top-search"><a href="#0"><i class="ti-search"></i></a></div>
+							<div class="search-top">
+								<form class="search-form">
+									<input type="text" placeholder="Pesquisar aqui..." name="search">
+									<button value="search" type="submit"><i class="ti-search"></i></button>
+								</form>
+							</div>
+						</div>
+						<div class="mobile-nav"></div>
+					</div>
+					<div class="col-lg-8 col-md-7 col-12">
+						<div class="search-bar-top">
+							<div class="search-bar">
+								<select>
+									<option selected="selected">Categorias</option>
+									<option>Legumes</option>
+									<option>Frutas</option>
+									<option>Verduras</option>
+								</select>
+								<form>
+									<input name="search" placeholder="Pesquisar produtos aqui....." type="search">
+									<button class="btnn"><i class="ti-search"></i></button>
+								</form>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-2 col-md-3 col-12">
+						<div class="right-bar">
+							<div class="sinlge-bar">
+								<a href="#" class="single-icon"><i class="fa fa-heart-o" aria-hidden="true"></i></a>
+							</div>
+							<div class="sinlge-bar">
+								<a href="#" class="single-icon"><i class="fa fa-user-circle-o" aria-hidden="true"></i></a>
+							</div>
+							<div class="sinlge-bar shopping">
+								<a href="#" class="single-icon"><i class="ti-bag"></i> <span class="total-count">2</span></a>
+								<div class="shopping-item">
+									<div class="dropdown-cart-header">
+										<span>2 Itens</span>
+										<a href="#">Ver Carrinho</a>
+									</div>
+									<ul class="shopping-list">
+										<li>
+											<a href="#" class="remove" title="Remover este item"><i class="fa fa-remove"></i></a>
+											<a class="cart-img" href="#"><img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=70&h=70&fit=crop" alt="#"></a>
+											<h4><a href="#">Manga Tommy (un)</a></h4>
+											<p class="quantity">1x - <span class="amount">R$ 3,50</span></p>
+										</li>
+										<li>
+											<a href="#" class="remove" title="Remover este item"><i class="fa fa-remove"></i></a>
+											<a class="cart-img" href="#"><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=70&h=70&fit=crop" alt="#"></a>
+											<h4><a href="#">Melancia (un)</a></h4>
+											<p class="quantity">1x - <span class="amount">R$ 18,90</span></p>
+										</li>
+									</ul>
+									<div class="bottom">
+										<div class="total">
+											<span>Total</span>
+											<span class="total-amount">R$ 22,40</span>
+										</div>
+										<a href="checkout.html" class="btn animate">Finalizar Compra</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="header-inner">
+			<div class="container">
+				<div class="cat-nav-head">
+					<div class="row">
+						<div class="col-12">
+							<div class="menu-area">
+								<nav class="navbar navbar-expand-lg">
+									<div class="navbar-collapse">
+										<div class="nav-inner">
+											<ul class="nav main-menu menu navbar-nav">
+												<li><a href="greenup.html">Início</a></li>
+												<li><a href="produto.html">Produtos</a></li>
+												<li><a href="about-us.html">Sobre Nós</a></li>
+												<li><a href="contact.html">Contatos</a></li>
+											</ul>
+										</div>
+									</div>
+								</nav>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</header>
+
+	<div class="breadcrumbs">
+		<div class="container">
+			<div class="row">
+				<div class="col-12">
+					<div class="bread-inner">
+						<ul class="bread-list">
+							<li><a href="greenup.html">Home<i class="ti-arrow-right"></i></a></li>
+							<li class="active">Cadastrar</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<section class="shop login section">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-6 offset-lg-3 col-12">
+					<div class="login-form">
+						<h2>Cadastrar</h2>
+						<p>Por favor, registre-se para finalizar sua compra mais rapidamente.</p>
+
+						<div class="alert-server-error" id="alert-server"></div>
+
+						<!-- name="nome" e name="senha" coincidem com o backend Express -->
+						<form class="form" id="form-register" method="post" action="/cadastro" novalidate>
+							<div class="row">
+								<div class="col-12">
+									<div class="form-group">
+										<label id="lbl-nome">Seu Nome<span>*</span></label>
+										<input type="text" id="reg-nome" name="nome" placeholder="Seu nome completo" required="required">
+										<span class="field-error-msg" id="err-nome"></span>
+									</div>
+								</div>
+								<div class="col-12">
+									<div class="form-group">
+										<label id="lbl-email">Seu E-mail<span>*</span></label>
+										<input type="email" id="reg-email" name="email" placeholder="seu@email.com" required="required">
+										<span class="field-error-msg" id="err-email"></span>
+									</div>
+								</div>
+								<div class="col-12">
+									<div class="form-group">
+										<label id="lbl-senha">Sua Senha<span>*</span></label>
+										<input type="password" id="reg-senha" name="senha" placeholder="Mínimo 6 caracteres" required="required">
+										<span class="field-error-msg" id="err-senha"></span>
+									</div>
+								</div>
+								<div class="col-12">
+									<div class="form-group">
+										<label id="lbl-confirma">Confirmar Senha<span>*</span></label>
+										<input type="password" id="reg-confirma" name="confirm_password" placeholder="Repita a senha" required="required">
+										<span class="field-error-msg" id="err-confirma"></span>
+									</div>
+								</div>
+								<div class="col-12">
+									<div class="form-group login-btn">
+										<button class="btn" type="submit">Registrar</button>
+										<a href="login.html" class="btn">Entrar</a>
+									</div>
+								</div>
+							</div>
+						</form>
+
+						<script>
+						(function() {
+							var form = document.getElementById('form-register');
+							var fields = {
+								nome:    { el: null, lbl: null, err: null },
+								email:   { el: null, lbl: null, err: null },
+								senha:   { el: null, lbl: null, err: null },
+								confirma:{ el: null, lbl: null, err: null }
+							};
+
+							function init() {
+								Object.keys(fields).forEach(function(k) {
+									fields[k].el  = document.getElementById('reg-' + k);
+									fields[k].lbl = document.getElementById('lbl-' + k);
+									fields[k].err = document.getElementById('err-' + k);
+								});
+								Object.keys(fields).forEach(function(k) {
+									fields[k].el.addEventListener('input', function() { validateField(k); });
+									fields[k].el.addEventListener('blur',  function() { validateField(k); });
+								});
+
+								// Erros do servidor via URL
+								var params = new URLSearchParams(window.location.search);
+								var erro = params.get('erro');
+								var alertEl = document.getElementById('alert-server');
+								if (erro === 'email_duplicado') {
+									alertEl.textContent = '⚠️ Este e-mail já está cadastrado. Tente fazer login.';
+									alertEl.classList.add('visible');
+									fields.email.el.classList.add('input-error');
+									fields.email.lbl.classList.add('label-error');
+								} else if (erro === 'campos') {
+									alertEl.textContent = '⚠️ Preencha todos os campos obrigatórios corretamente.';
+									alertEl.classList.add('visible');
+								}
+							}
+
+							function setError(k, msg) {
+								fields[k].el.classList.add('input-error');
+								fields[k].el.classList.remove('input-ok');
+								fields[k].lbl.classList.add('label-error');
+								fields[k].err.textContent = msg;
+								fields[k].err.classList.add('visible');
+							}
+
+							function clearError(k) {
+								fields[k].el.classList.remove('input-error');
+								fields[k].el.classList.add('input-ok');
+								fields[k].lbl.classList.remove('label-error');
+								fields[k].err.textContent = '';
+								fields[k].err.classList.remove('visible');
+							}
+
+							function validateField(k) {
+								var val = fields[k].el.value;
+								if (k === 'nome') {
+									if (!val.trim()) setError(k, 'O nome é obrigatório.');
+									else if (val.trim().length < 3) setError(k, 'Nome deve ter pelo menos 3 caracteres.');
+									else clearError(k);
+								} else if (k === 'email') {
+									var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+									if (!val.trim()) setError(k, 'O e-mail é obrigatório.');
+									else if (!re.test(val.trim())) setError(k, 'Insira um e-mail válido.');
+									else clearError(k);
+								} else if (k === 'senha') {
+									if (!val) setError(k, 'A senha é obrigatória.');
+									else if (val.length < 6) setError(k, 'A senha deve ter pelo menos 6 caracteres.');
+									else clearError(k);
+									if (fields.confirma.el.value) validateField('confirma');
+								} else if (k === 'confirma') {
+									if (!val) setError(k, 'Por favor, confirme sua senha.');
+									else if (val !== fields.senha.el.value) setError(k, 'As senhas não coincidem.');
+									else clearError(k);
+								}
+							}
+
+							function validateAll() {
+								['nome','email','senha','confirma'].forEach(validateField);
+								return !document.querySelector('#form-register .input-error');
+							}
+
+							if (form) {
+								if (document.readyState !== 'loading') init();
+								else document.addEventListener('DOMContentLoaded', init);
+								form.addEventListener('submit', function(e) {
+									if (!validateAll()) e.preventDefault();
+								});
+							}
+						})();
+						</script>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="footer-top section">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-5 col-md-6 col-12">
+						<div class="single-footer about">
+							<div class="logo">
+								<a href="greenup.html"><img src="images/green_up-removebg-preview (2).png" alt="#" style="width: 200px;"></a>
+							</div>
+							<p class="text">Mais do que um hortifruti, buscamos ser referência em qualidade, confiança e bom atendimento, atendendo tanto consumidores finais quanto estabelecimentos comerciais.</p>
+							<p class="call">Tem dúvidas? Ligue 24h<span><a href="tel:123456789">+0123 456 789</a></span></p>
+						</div>
+					</div>
+					<div class="col-lg-2 col-md-6 col-12">
+						<div class="single-footer links">
+							<h4>Informações</h4>
+							<ul>
+								<li><a href="about-us.html">Sobre Nós</a></li>
+								<li><a href="#">Perguntas Frequentes</a></li>
+								<li><a href="#">Termos e Condições</a></li>
+								<li><a href="contact.html">Fale Conosco</a></li>
+								<li><a href="#">Ajuda</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-lg-2 col-md-6 col-12">
+						<div class="single-footer links">
+							<h4>Atendimento ao Cliente</h4>
+							<ul>
+								<li><a href="#">Formas de Pagamento</a></li>
+								<li><a href="#">Reembolso</a></li>
+								<li><a href="#">Devoluções</a></li>
+								<li><a href="#">Frete</a></li>
+								<li><a href="#">Política de Privacidade</a></li>
+							</ul>
+						</div>
+					</div>
+					<div class="col-lg-3 col-md-6 col-12">
+						<div class="single-footer social">
+							<h4>Entre em Contato</h4>
+							<div class="contact">
+								<ul>
+									<li>Rua do Limão, 123 - São Paulo.</li>
+									<li>suporte@greenup.com</li>
+									<li>+0123 456 789</li>
+								</ul>
+							</div>
+							<ul>
+								<li><a href="#"><i class="ti-facebook"></i></a></li>
+								<li><a href="#"><i class="ti-twitter"></i></a></li>
+								<li><a href="#"><i class="ti-flickr"></i></a></li>
+								<li><a href="#"><i class="ti-instagram"></i></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="copyright">
+			<div class="container">
+				<div class="inner">
+					<div class="row">
+						<div class="col-lg-6 col-12">
+							<div class="left">
+								<p>Copyright © 2026 <a href="#">soluTIon</a> - Todos os Direitos Reservados.</p>
+							</div>
+						</div>
+						<div class="col-lg-6 col-12">
+							<div class="right">
+								<img src="images/payments.png" alt="#">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery-migrate-3.0.0.js"></script>
+	<script src="js/jquery-ui.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/colors.js"></script>
+	<script src="js/slicknav.min.js"></script>
+	<script src="js/owl-carousel.js"></script>
+	<script src="js/magnific-popup.js"></script>
+	<script src="js/facnybox.min.js"></script>
+	<script src="js/waypoints.min.js"></script>
+	<script src="js/finalcountdown.min.js"></script>
+	<script src="js/nicesellect.js"></script>
+	<script src="js/flex-slider.js"></script>
+	<script src="js/scrollup.js"></script>
+	<script src="js/onepage-nav.min.js"></script>
+	<script src="js/easing.js"></script>
+	<script src="js/active.js"></script>
+</body>
+</html>

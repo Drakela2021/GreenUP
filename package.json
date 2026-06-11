@@ -1,0 +1,16 @@
+{
+  "name": "greenup-site-final",
+  "version": "1.0.0",
+  "description": "GreenUp - Site completo com painel administrativo",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}
